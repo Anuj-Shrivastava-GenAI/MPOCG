@@ -1,0 +1,1 @@
+a “Multi-Platform Content Generator App” that specializes in giving post captions with hashtags for Instagram, Facebook, LinkedIn and YouTube (Title, description with hashtags and tags instead of captions).
